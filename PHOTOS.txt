@@ -1,0 +1,39 @@
+MODE D’EMPLOI
+Décompresser tout le ZIP, puis ouvrir index.html dans Chrome ou Edge. Ne pas déplacer index.html hors de son dossier.
+Pour remplacer une photo, remplacer le fichier dans assets en gardant exactement son nom et le format JPEG.
+Sur GitHub, importer index.html et le dossier assets ensemble.
+
+Correspondance des photos :
+assets/lamp-lit-africa.jpg — Our completed illuminated Earth lampshade
+assets/paper-sketch.jpg — Initial paper sketch: ribs, rings and a spherical envelope.
+assets/digital-concepts.jpg — Exploration of flames, lattices, orbital rings and organic shapes.
+assets/spiral-concepts.jpg — Alternative spiral and faceted balloon shapes.
+assets/orbital-concepts.jpg — Experiments with intersecting rings and spherical structures.
+assets/frame-first.jpg — First open balloon frame.
+assets/frame-top.jpg — Top view of the early rib assembly.
+assets/frame-bottom.jpg — Bottom view of the support ring.
+assets/frame-early.jpg — Early frame with temporary basket.
+assets/sphere-experiment.jpg — Exploration of a sphere made with crossing strips.
+assets/prototype-front.jpg — First complete cardboard prototype.
+assets/prototype-side.jpg — Early satellite placement and frame.
+assets/prototype-hand.jpg — Checking the proportions of the handheld prototype.
+assets/basket-round.jpg — Cylindrical basket with star-shaped cutouts.
+assets/frame-large.jpg — Larger frame with elongated lower ribs.
+assets/earth-moon-sketch.jpg — Earth and Moon envelope patterns and the curved rib concept.
+assets/technical-drawing.jpg — Numbered technical drawing of the final assembly and planned dimensions.
+assets/ring-upper.jpg — 01 · Upper support ring
+assets/ring-equator.jpg — 02 · Equatorial ring
+assets/ring-lower.jpg — 03 · Lower support ring
+assets/ring-connection.jpg — 04 · Basket connection ring
+assets/basket-pattern.jpg — 05 · Square basket with gear cutouts
+assets/basket-lid.jpg — 06 · Basket lid
+assets/moon-pattern.jpg — 07 · Moon gores with crater holes
+assets/earth-pattern.jpg — 08 · Earth gores with continent cutouts
+assets/rib-pattern.jpg — 09 · Curved structural ribs
+assets/lamp-lit-front.jpg — Final suspended lampshade, illuminated.
+assets/lamp-lit-africa.jpg — The illuminated continent silhouettes and final square basket.
+assets/lamp-lit-test.jpg — Lighting test from another viewpoint.
+assets/team.jpg — Our team with the completed lampshade.
+05.01 assets/bulb-support-detail.jpg — cardboard extensions around upper opening
+
+cricut-design-space.jpg — Cricut Design Space project screenshot (04.10).
